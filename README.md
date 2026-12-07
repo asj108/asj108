@@ -4,12 +4,19 @@ Student at **NIT Warangal**, interested in **digital design**, **RTL development
 I like building hardware from the ground up, then proving it works with self-checking testbenches.
 
 ## 🛠️ Skills
-- **Hardware:** Verilog HDL, RTL design, simulation and verification
+- **Hardware:** Verilog HDL, RTL design, simulation and verification, memory BIST / design for testability
 - **FPGA tools:** Xilinx Vivado (synthesis, implementation, behavioral simulation), Nexys 4 DDR (Artix-7)
 - **Programming:** Python, C / C++
 - **Workflow:** Git, GitHub Actions CI, Icarus Verilog
 
-## 📌 Featured project
+## 📌 Featured projects
+### [Memory BIST with March mSR+ on the Nexys 4 DDR](https://github.com/asj108/Nexys4-Memory-BIST-mSr-Plus)
+A Verilog RTL-BIST IP core that tests a 256 × 32 SRAM with 9 March algorithms, including March mSR+ (IEEE TVLSI 2025).
+A fault-injectable SRAM model covers 10 fault types; March mSR+ detects all of them, including the dynamic coupling faults CFdrd and CFwd that classic algorithms miss.
+Runs on the Nexys 4 DDR, with switches to choose the algorithm and fault, and results on the LEDs and 7-segment display.
+
+[![Simulation](https://github.com/asj108/Nexys4-Memory-BIST-mSr-Plus/actions/workflows/simulate.yml/badge.svg)](https://github.com/asj108/Nexys4-Memory-BIST-mSr-Plus/actions/workflows/simulate.yml)
+
 ### [I2C Master-Slave Protocol](https://github.com/asj108/I2C-Protocol)
 A synthesizable I2C master and slave in Verilog, supporting 7-bit and 10-bit addressing, clock stretching, repeated-START and multi-byte burst transfers.
 A self-checking testbench covers 8 protocol scenarios, including NACK recovery, and runs automatically on every change with GitHub Actions.
@@ -17,5 +24,6 @@ A self-checking testbench covers 8 protocol scenarios, including NACK recovery, 
 [![Simulation](https://github.com/asj108/I2C-Protocol/actions/workflows/simulate.yml/badge.svg)](https://github.com/asj108/I2C-Protocol/actions/workflows/simulate.yml)
 
 ## 🌱 Currently
+- Learning the open-source RTL-to-GDS flow (LibreLane)
 - Exploring more on-chip communication protocols and FPGA designs
 - Getting better at verification and clean, well-documented RTL
