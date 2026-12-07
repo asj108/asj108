@@ -23,6 +23,14 @@ A self-checking testbench covers 8 protocol scenarios, including NACK recovery, 
 
 [![Simulation](https://github.com/asj108/I2C-Protocol/actions/workflows/simulate.yml/badge.svg)](https://github.com/asj108/I2C-Protocol/actions/workflows/simulate.yml)
 
+### [Fast Adders in Verilog](https://github.com/asj108/Fast-Adders-Verilog)
+Ripple-carry, carry-select and Kogge-Stone 16-bit adders, compared side by side and verified against `a + b + cin` (all 4-bit inputs, plus 20,000 random 16-bit ones).
+
+[![Tests](https://github.com/asj108/Fast-Adders-Verilog/actions/workflows/test.yml/badge.svg)](https://github.com/asj108/Fast-Adders-Verilog/actions/workflows/test.yml)
+
+## 📚 Fundamentals
+**[Verilog Digital Design Basics](https://github.com/asj108/verilog-digital-design-basics):** gates, multiplexers, adders, subtractors, decoders, encoder, comparator, parity, flip-flops, a universal shift register and a serial adder, in gate-level, dataflow and behavioral styles. Every design is checked exhaustively on each push.
+
 ## 🌱 Currently
 - Learning the open-source RTL-to-GDS flow (LibreLane)
 - Exploring more on-chip communication protocols and FPGA designs
