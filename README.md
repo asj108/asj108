@@ -7,6 +7,7 @@ I like building hardware from the ground up, then proving it works with self-che
 - **Hardware:** Verilog HDL, RTL design, simulation and verification, memory BIST / design for testability
 - **FPGA tools:** Xilinx Vivado (synthesis, implementation, behavioral simulation), Nexys 4 DDR (Artix-7)
 - **Programming:** Python, C / C++
+- **Embedded:** ESP32 (Arduino), UART / I2C sensors, Bluetooth LE, MIT App Inventor
 - **Workflow:** Git, GitHub Actions CI, Icarus Verilog
 
 ## 📌 Featured projects
@@ -27,6 +28,12 @@ A self-checking testbench covers 8 protocol scenarios, including NACK recovery, 
 Ripple-carry, carry-select and Kogge-Stone 16-bit adders, compared side by side and verified against `a + b + cin` (all 4-bit inputs, plus 20,000 random 16-bit ones).
 
 [![Tests](https://github.com/asj108/Fast-Adders-Verilog/actions/workflows/test.yml/badge.svg)](https://github.com/asj108/Fast-Adders-Verilog/actions/workflows/test.yml)
+
+### [RoadEye: LiDAR Pothole Detector](https://github.com/asj108/RoadEye-Pothole-Detector)
+An ESP32-S3 device for two-wheelers: a TF Mini Plus LiDAR spots sudden dips in the road, an accelerometer filters out false alarms from the bike's own bouncing, and a buzzer warns the rider.
+Each pothole is sent over Bluetooth LE to an MIT App Inventor app, which saves its GPS location for viewing in Google Maps. (Team project; I built the firmware, the app and the wiring.)
+
+[![Compile](https://github.com/asj108/RoadEye-Pothole-Detector/actions/workflows/compile.yml/badge.svg)](https://github.com/asj108/RoadEye-Pothole-Detector/actions/workflows/compile.yml)
 
 ## 📚 Fundamentals
 **[Verilog Digital Design Basics](https://github.com/asj108/verilog-digital-design-basics):** gates, multiplexers, adders, subtractors, decoders, encoder, comparator, parity, flip-flops, a universal shift register and a serial adder, in gate-level, dataflow and behavioral styles. Every design is checked exhaustively on each push.
